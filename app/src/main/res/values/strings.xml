@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">LR4</string>
+    <string name="hint_title">Назва альбому</string>
+    <string name="hint_artist">Виконавець</string>
+    <string name="hint_genre">Жанр</string>
+    <string name="hint_release_year">Рік випуску</string>
+    <string name="hint_track_count">Кількість треків</string>
+    <string name="add_album">Додати альбом</string>
+    <string name="input_error">Заповніть усі поля коректно</string>
+</resources>
